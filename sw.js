@@ -1,5 +1,5 @@
 // SnowDrift — سرویس‌ورکر: کش آفلاین (network-first با پشتیبان کش)
-const CACHE = 'snowdrift-v2';
+const CACHE = 'snowdrift-v3';
 const CORE = ['./index.html', './styles.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
