@@ -137,3 +137,32 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 @media (orientation:portrait) and (max-width:600px){
   #rotate{display:flex}
 }
+
+/* ===== چیدمان گوشی در حالت افقی ===== */
+.gears{pointer-events:none;position:absolute;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-direction:column;gap:8px}
+.gears .gear{pointer-events:auto;width:50px;height:50px;font-size:17px;pointer-events:auto}
+.tbtn.gear{background:rgba(60,70,90,.7)}
+#touch .tbtn.on{background:var(--acc);color:#04202e}
+@media (max-height:520px) and (orientation:landscape){
+  #topbtns{left:50%;top:6px;transform:translateX(-50%);gap:6px}
+  #topbtns button{width:36px;height:36px;font-size:16px;border-radius:10px}
+  #surfChip{display:none}
+  .hud-top{top:6px;right:8px;gap:6px}
+  .chip{font-size:12px;padding:4px 9px;border-radius:9px}
+  .hud-left{top:6px;left:8px;gap:6px}
+  #minimap{width:96px;height:96px;border-radius:12px}
+  #contractBox{max-width:160px;font-size:11px;padding:6px 9px}
+  .hud-bottom{top:44px;right:8px;bottom:auto;left:auto;flex-direction:column;align-items:flex-end;gap:6px}
+  #speedo{padding:4px 12px}
+  #speedo b{font-size:24px}
+  .meters .meter i{width:84px}
+  .steer{bottom:10px;left:10px;gap:8px}
+  .steer .tbtn{width:64px;height:64px;font-size:20px}
+  .pedals{bottom:10px;right:10px;display:flex;align-items:flex-end;gap:8px}
+  .pedals .tbtn{width:auto;height:auto}
+  #btn-nitro,#btn-handbrake{width:52px;height:52px;font-size:18px}
+  #pedal-brake{width:72px;height:64px;font-size:14px}
+  #pedal-throttle{width:84px;height:84px;font-size:17px}
+  .gears{bottom:10px}
+  .gears .gear{width:44px;height:44px;font-size:15px}
+}
